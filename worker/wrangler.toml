@@ -1,0 +1,9 @@
+name = "veroisoardi-negotiate"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "veroisoardi.com/", zone_name = "veroisoardi.com" },
+  { pattern = "veroisoardi.com/index.html", zone_name = "veroisoardi.com" },
+]
